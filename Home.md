@@ -1,14 +1,14 @@
 # Welcome to the RectTransform wiki!
 
-## Screen : 
+## Screen relation : 
 ![explanation1-01](https://cloud.githubusercontent.com/assets/2721436/25786022/0a8452ec-338e-11e7-8e38-22727f39ed7a.png)
-## Screen size :
+### Screen size :
 ![explanation2-01](https://cloud.githubusercontent.com/assets/2721436/25786036/28f0a582-338e-11e7-850e-49cd99ea941d.png)
-## Cartesian coordinates :
+### Cartesian coordinates :
 ![explanation3-01](https://cloud.githubusercontent.com/assets/2721436/25786031/28d2b86a-338e-11e7-8d74-4ae9c269eada.png)
-## Anchor relation with the screen size
+### Anchor relation with the screen size
 ![explanation5-01](https://cloud.githubusercontent.com/assets/2721436/25786029/28cf93f6-338e-11e7-9625-ecc9c92cbed9.png)
-## Rectransform Usage :
+## RectTransform Usage :
 ### Anchor rectangle created by anchorMin and anchorMax :
 ![explanation6-01](https://cloud.githubusercontent.com/assets/2721436/25786030/28d28714-338e-11e7-82de-e4a30c40d3e0.png)
 ### The anchor rectangle center
